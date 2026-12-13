@@ -3,7 +3,7 @@ from torch import nn
 
 
 
-def dc_decomp(Wt: torch.tensor):
+def dc_decomp(Wt, dtype=torch.tensor):
   orig_shape = Wt.shape # save the original shape
   Wt = Wt.reshape(-1) # vectorise the tensor 
   Wt_pos = torch.zeros(len(Wt)) 
