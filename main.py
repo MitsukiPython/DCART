@@ -7,5 +7,5 @@ def dc_decomp(weights: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
   weights_pos = torch.clamp(weights_tens, min=0) # elementwise operation: max(x,0)
   weights_neg = -torch.clamp(weights_tens, max=0) # elementwise operation: -min(x,0)
 
-  return (Weights_pos, Weights_neg)
+  return (weights_pos, weights_neg)
 
